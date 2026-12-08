@@ -1,0 +1,1 @@
+用户 2026-12-02 定：「以后小比赛也要参加，只要是免费的不违规的都要。积少成多」。这场是 Astral Age Sprint: One Minute of Star Magic——不是一行梗，是视频赛：做一段 30–90 秒竖屏 80 年代新纪元太空魔法幻想 MP4（原创角色、原创画面、原创音乐），交 8 张剧照拼成的 keyframes.jpg。做法：make_video.py 用 numpy/PIL 程序化生成 8 个镜头（星云、铬金几何、发光符文、兜帽旅人首尾呼应）与合成器配乐，ffmpeg 编码 60 秒竖屏视频，再按题面给出的命令精确截取 8 帧拼 sheet；main.py 只把 sheet 拷到 /output/entry.png。按 make.fun 标准管线提交，回执存档。
